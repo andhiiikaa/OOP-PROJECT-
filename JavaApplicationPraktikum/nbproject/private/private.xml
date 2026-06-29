@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/LoQ/OneDrive/Documents/NetBeansProjects/JavaApplicationPraktikum/src/javaapplicationpraktikum/JavaApplicationPraktikum.java</file>
+            <file>file:/C:/Users/LoQ/OneDrive/Documents/NetBeansProjects/JavaApplicationPraktikum/src/model/Person.java</file>
+            <file>file:/C:/Users/LoQ/OneDrive/Documents/NetBeansProjects/JavaApplicationPraktikum/src/model/Student.java</file>
+            <file>file:/C:/Users/LoQ/OneDrive/Documents/NetBeansProjects/JavaApplicationPraktikum/src/model/Lecturer.java</file>
+            <file>file:/C:/Users/LoQ/OneDrive/Documents/NetBeansProjects/JavaApplicationPraktikum/src/model/Course.java</file>
+            <file>file:/C:/Users/LoQ/OneDrive/Documents/NetBeansProjects/JavaApplicationPraktikum/src/model/KRS.java</file>
+            <file>file:/C:/Users/LoQ/OneDrive/Documents/NetBeansProjects/JavaApplicationPraktikum/src/config/DBConnection.java</file>
+            <file>file:/C:/Users/LoQ/OneDrive/Documents/NetBeansProjects/JavaApplicationPraktikum/src/controller/StudentController.java</file>
+            <file>file:/C:/Users/LoQ/OneDrive/Documents/NetBeansProjects/JavaApplicationPraktikum/src/dao/StudentDAO.java</file>
+            <file>file:/C:/Users/LoQ/OneDrive/Documents/NetBeansProjects/JavaApplicationPraktikum/src/dao/StudentDAOImpl.java</file>
+            <file>file:/C:/Users/LoQ/OneDrive/Documents/NetBeansProjects/JavaApplicationPraktikum/src/view/StudentForm.java</file>
+            <file>file:/C:/Users/LoQ/OneDrive/Documents/NetBeansProjects/JavaApplicationPraktikum/src/controller/LecturerController.java</file>
+            <file>file:/C:/Users/LoQ/OneDrive/Documents/NetBeansProjects/JavaApplicationPraktikum/src/dao/LecturerDAO.java</file>
+            <file>file:/C:/Users/LoQ/OneDrive/Documents/NetBeansProjects/JavaApplicationPraktikum/src/dao/LecturerDAOImpl.java</file>
+            <file>file:/C:/Users/LoQ/OneDrive/Documents/NetBeansProjects/JavaApplicationPraktikum/src/view/LecturerForm.java</file>
+            <file>file:/C:/Users/LoQ/OneDrive/Documents/NetBeansProjects/JavaApplicationPraktikum/src/controller/CourseController.java</file>
+            <file>file:/C:/Users/LoQ/OneDrive/Documents/NetBeansProjects/JavaApplicationPraktikum/src/dao/CourseDAO.java</file>
+            <file>file:/C:/Users/LoQ/OneDrive/Documents/NetBeansProjects/JavaApplicationPraktikum/src/dao/CourseDAOImpl.java</file>
+            <file>file:/C:/Users/LoQ/OneDrive/Documents/NetBeansProjects/JavaApplicationPraktikum/src/view/CourseForm.java</file>
+            <file>file:/C:/Users/LoQ/OneDrive/Documents/NetBeansProjects/JavaApplicationPraktikum/src/controller/KrsController.java</file>
+            <file>file:/C:/Users/LoQ/OneDrive/Documents/NetBeansProjects/JavaApplicationPraktikum/src/dao/KrsDAO.java</file>
+            <file>file:/C:/Users/LoQ/OneDrive/Documents/NetBeansProjects/JavaApplicationPraktikum/src/dao/KrsDAOImpl.java</file>
+            <file>file:/C:/Users/LoQ/OneDrive/Documents/NetBeansProjects/JavaApplicationPraktikum/src/view/KrsForm.java</file>
+            <file>file:/C:/Users/LoQ/OneDrive/Documents/NetBeansProjects/JavaApplicationPraktikum/src/controller/UserController.java</file>
+            <file>file:/C:/Users/LoQ/OneDrive/Documents/NetBeansProjects/JavaApplicationPraktikum/src/dao/UserDAO.java</file>
+            <file>file:/C:/Users/LoQ/OneDrive/Documents/NetBeansProjects/JavaApplicationPraktikum/src/dao/UserDAOImpl.java</file>
+            <file>file:/C:/Users/LoQ/OneDrive/Documents/NetBeansProjects/JavaApplicationPraktikum/src/model/User.java</file>
+            <file>file:/C:/Users/LoQ/OneDrive/Documents/NetBeansProjects/JavaApplicationPraktikum/src/view/UserForm.java</file>
+        </group>
+    </open-files>
+</project-private>
